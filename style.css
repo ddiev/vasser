@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.spark {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.spark div {
+    display: flex;
+    justify-content: center;
+    flex-grow: 1;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.orderbtn {
+    color: white;
+    background-color: rgb(194, 152, 221);
+    padding: 15px 40px;
+    border-radius: 50px;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(192, 192, 192, 0.616);
+    border-radius: 50px;
+    flex-wrap: wrap;
+}
+
+.main-button {
+    color: white;
+    background-color: rgb(211, 153, 67);
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 20px;
+}
+
+.main h1 {
+    font-size: 50px;
+    width: 600px;
+}
+
+.main p {
+    font-size: 35px;
+    width: 600px;
+}
+
+.fly {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(179, 169, 169);
+    border-radius: 60px;
+    margin-top: 30px;
+    font-size: 23px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    background-color: rgb(116, 61, 219);
+    color: rgb(255, 255, 255);
+    margin-top: 50px;
+    padding: 25px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.footer h2 {
+    font-weight: 500;
+}
+
+.contant {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.adv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 100px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.adv p {
+    width: 250px;
+    font-size: 20px;
+}
+
+.BOCXOD {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin-top: 50px;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    width: 800px;
+    max-width: 100%;
+    gap: 40px;
+    justify-content: center;
+}
+
+@media (max-width: 1024px) {
+    ul {
+        gap: 40px;
+    }
+
+    .spark div {
+        gap: 20px;
+    }
+
+    .main h1 {
+        font-size: 38px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .main p {
+        font-size: 24px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .adv {
+        gap: 50px;
+    }
+
+    .footer {
+        gap: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .spark {
+        flex-direction: column;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .spark div {
+        flex-direction: column;
+    }
+
+    .main {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .main h1 {
+        font-size: 28px;
+    }
+
+    .main p {
+        font-size: 18px;
+    }
+
+    .adv {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .adv p {
+        width: 100%;
+    }
+
+    .fly {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .BOCXOD {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery {
+        gap: 20px;
+    }
+
+    .gallery img {
+        width: 45%;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contant {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .main h1 {
+        font-size: 22px;
+    }
+
+    .main p {
+        font-size: 16px;
+    }
+
+    .main-button {
+        padding: 12px 26px;
+        font-size: 16px;
+    }
+
+    .orderbtn {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+
+    .adv p {
+        font-size: 14px;
+    }
+
+    .fly {
+        font-size: 18px;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+
+    .contant {
+        font-size: 16px;
+    }
+}
